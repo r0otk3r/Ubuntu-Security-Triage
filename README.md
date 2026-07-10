@@ -1,3 +1,6 @@
+<img width="1672" height="941" alt="ubuntu" src="https://github.com/user-attachments/assets/d2b17f95-0e70-45a8-b766-745d1259d98f" />
+
+
 # 🛡️ Ubuntu Server Defensive Security Toolkit
 
 Comprehensive **Blue Team triage and incident response collection script** for Ubuntu Server systems.  
